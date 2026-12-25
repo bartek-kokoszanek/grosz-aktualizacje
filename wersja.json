@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.4\",\"data\":\"2026-12-25\",\"zmiany\":[\"Przełącznik bilansu na Pulpicie: miesiąc, rok, lata\",\"Pulpit bez sekcji „Ostatnie wpisy”, są w Historii\"],\"android\":{\"plik\":\"android/Grosz-2.4.apk\",\"sha256\":\"3e19e57d6c9cb75a7225d1f991d1e70286f41ba93acc71f8d6df70c5c5262719\",\"rozmiar\":16708944},\"windows\":{\"plik\":\"windows/grosz-2.4.json.gz\",\"sha256\":\"624f8a27c099c19bf5d6bae9eebaafef78a136217a04b909d232c6e1185d2deb\",\"rozmiar\":192221}}",
- "s": "tNRLI7d0Si5U1HrSxTlY16bNDXupOYavpG+Z0iUs8q7nfJA2hcxslmw2DRnNtyt8RgXfALa2//3LZaefKLNAxQ=="
+ "d": "{\"wersja\":\"2.5\",\"data\":\"2026-12-25\",\"zmiany\":[\"Porównanie: przychody, wydatki i bilans dla każdego okresu\",\"Stuknięcie kategorii w Statystykach pokazuje jej składniki z datami\",\"Wyszukiwarka w Historii\",\"Bilans miesiąca i roku na wykresach kołowych na Pulpicie\"],\"android\":{\"plik\":\"android/Grosz-2.5.apk\",\"sha256\":\"3463c800de15fbfcb8f6c117dbc56ee7c49f96a49c48593ff24b8e9d53e1f357\",\"rozmiar\":16711292},\"windows\":{\"plik\":\"windows/grosz-2.5.json.gz\",\"sha256\":\"90d2096ea8974ff1ab4c91247ecf7755e04ea11b214fc10b018566e9e32087f5\",\"rozmiar\":195835}}",
+ "s": "UISI0284ExGnTfmAbrXPMRWbC8msDNMzdnTTxhDo8qkOHL3S55+Eazw6oxydDdk81xHSpZzGQz9btx/NhzJCDQ=="
 }
