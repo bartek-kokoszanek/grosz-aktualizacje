@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.3\",\"data\":\"2026-12-25\",\"zmiany\":[\"Nazwa i numer wersji w Ustawieniach\",\"Aktualizacje pobierane w samej aplikacji\",\"Mniejszy plik na telefon\"],\"android\":{\"plik\":\"android/Grosz-2.3.apk\",\"sha256\":\"10de38fbb57dcfdccc404c4f0611d9c2ce751907d06454a0c88c993a41727533\",\"rozmiar\":16708776},\"windows\":{\"plik\":\"windows/grosz-2.3.json.gz\",\"sha256\":\"54c5ce336f55303f653c5159cb5b78da8f5e495b18c185fa51d18d71ab35140b\",\"rozmiar\":191954}}",
- "s": "/8at1wrFM2TI8YiyvBIlYdcSZw/hyoIiID47kqyBxNmJnUt+koHaH8orj6m3SSVtMmqk7CqIZwHif+S/6eOX8w=="
+ "d": "{\"wersja\":\"2.4\",\"data\":\"2026-12-25\",\"zmiany\":[\"Przełącznik bilansu na Pulpicie: miesiąc, rok, lata\",\"Pulpit bez sekcji „Ostatnie wpisy”, są w Historii\"],\"android\":{\"plik\":\"android/Grosz-2.4.apk\",\"sha256\":\"3e19e57d6c9cb75a7225d1f991d1e70286f41ba93acc71f8d6df70c5c5262719\",\"rozmiar\":16708944},\"windows\":{\"plik\":\"windows/grosz-2.4.json.gz\",\"sha256\":\"624f8a27c099c19bf5d6bae9eebaafef78a136217a04b909d232c6e1185d2deb\",\"rozmiar\":192221}}",
+ "s": "tNRLI7d0Si5U1HrSxTlY16bNDXupOYavpG+Z0iUs8q7nfJA2hcxslmw2DRnNtyt8RgXfALa2//3LZaefKLNAxQ=="
 }
