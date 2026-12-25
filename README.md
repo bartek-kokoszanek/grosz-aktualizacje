@@ -1,6 +1,6 @@
-# Grosz: aktualizacje
+# Everyday Wallet: aktualizacje
 
-Pliki, które aplikacja Grosz pobiera sama, gdy pojawi się nowa wersja. Nie ma tu kodu ani żadnych danych użytkownika.
+Pliki, które aplikacja Everyday Wallet (dawniej Grosz) pobiera sama, gdy pojawi się nowa wersja. Nie ma tu kodu ani żadnych danych użytkownika.
 
 - `wersja.json`: opis najnowszej wersji, podpisany kluczem wydawcy
 - `android/`: aplikacja na telefon

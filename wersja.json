@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.6\",\"data\":\"2026-12-25\",\"zmiany\":[\"Synchronizacja telefonu i komputera przez Twoje prywatne repozytorium GitHub, z szyfrowaniem\",\"Połączenie telefonu kodem QR z ekranu komputera\"],\"android\":{\"plik\":\"android/Grosz-2.6.apk\",\"sha256\":\"a2a7d0955e63464ad4820a401d22b5c58b31c7e01b21b27cb27d1a2cb9bcb9eb\",\"rozmiar\":16583974},\"windows\":{\"plik\":\"windows/grosz-2.6.json.gz\",\"sha256\":\"b63dde5a8e90c02545a24bc536c4993eee00fa59b666c84697d8b6e740c5b3cc\",\"rozmiar\":281857}}",
- "s": "BmKFiFe2riFihyFv8MeRz6vJK1hMWadHuAJyc47ezyy9hQpYbNtdUCBLIsrZlyakh79MxVQhbZNZimK6GINuQw=="
+ "d": "{\"wersja\":\"2.7\",\"data\":\"2026-12-25\",\"zmiany\":[\"Notatki: zapiski z pracy i domu z datą, godziną i wyszukiwarką\",\"Karta „Wszystko” z podsumowaniem całości na Pulpicie\",\"Nowa nazwa: Everyday Wallet\"],\"android\":{\"plik\":\"android/Grosz-2.7.apk\",\"sha256\":\"224bbb152a06e0185b7d3158a1a68a5cb19e9cff7e5e10babaa0f1b645aebe44\",\"rozmiar\":16586450},\"windows\":{\"plik\":\"windows/grosz-2.7.json.gz\",\"sha256\":\"53eaa6f8c9b926863781d27d1d7def9284ecf4f2f5e0b52a7c06273c29dc75c4\",\"rozmiar\":285168}}",
+ "s": "r27Gl5fBdl13Jj9spTbfa0FrR0EtUywINSQK139qqZBjb+o3DpmG/DwHnPTIAB05Pdj/y5Jeq1uYAiV1lZwIHQ=="
 }
