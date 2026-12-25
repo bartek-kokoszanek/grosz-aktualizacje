@@ -1,1 +1,9 @@
-# grosz-aktualizacje
+# Grosz: aktualizacje
+
+Pliki, które aplikacja Grosz pobiera sama, gdy pojawi się nowa wersja. Nie ma tu kodu ani żadnych danych użytkownika.
+
+- `wersja.json`: opis najnowszej wersji, podpisany kluczem wydawcy
+- `android/`: aplikacja na telefon
+- `windows/`: aktualizacja programu na Windows
+
+Aplikacja sprawdza podpis opisu i skrót SHA-256 pliku, zanim cokolwiek zainstaluje.
