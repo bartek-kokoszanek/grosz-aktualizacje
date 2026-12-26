@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.10\",\"data\":\"2026-12-26\",\"zmiany\":[\"Nowe kolory: przychody niebieskie, bilans i oszczędności zielone, wydatki czerwone\",\"Widżet w tych samych kolorach\"],\"android\":{\"plik\":\"android/Grosz-2.10.apk\",\"sha256\":\"650259ffaefb6eff08a6886c16ac79501c92b94f359644260e40bd3491a58490\",\"rozmiar\":16506854},\"windows\":{\"plik\":\"windows/grosz-2.10.json.gz\",\"sha256\":\"ec61371e7ebdac2518c412f0ab7c8bd811329f4f1032bf41b97bef7bbd963979\",\"rozmiar\":188302}}",
- "s": "i3uVPj08abGYDUtxF2YI1DF0spJ7vLJu0ip9ysLPD4+4NTty0kjcnAfaGYgTvLmL+XyPrfU+XKeTu+USre0QdA=="
+ "d": "{\"wersja\":\"2.11\",\"data\":\"2026-12-26\",\"zmiany\":[\"Przywrócone kolory: przychody zielone, wydatki czerwone, bilans niebieski\",\"Ujemny bilans jest czerwony\",\"Mniejsza czcionka kwoty przy dodawaniu wpisu, mieszczą się duże kwoty\"],\"android\":{\"plik\":\"android/Grosz-2.11.apk\",\"sha256\":\"2f5381fa0476b60eeb1cb15bc2780a920639bc1ea77a5b43ab582c9ba1fdf98b\",\"rozmiar\":16506942},\"windows\":{\"plik\":\"windows/grosz-2.11.json.gz\",\"sha256\":\"4150caf926657f099f2cd30da5d0177bdaffcaeea220952febb7a9f0f921c087\",\"rozmiar\":188310}}",
+ "s": "aJbI3K79C98ljhOYl0svFTUNoSQQrACL4AJtbZyFKXp1f61BMcEumGmRndUtbhHDm89tHYdnKhvXJY2Q4ofKhw=="
 }
