@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.9\",\"data\":\"2026-12-26\",\"zmiany\":[\"Notatka przy dodawaniu wpisu na całą szerokość ekranu, pełne nazwy kont\",\"Kolory kwot: przychody zielone, wydatki czerwone, bilans i oszczędności niebieskie\",\"Nowa ikona aplikacji i nowy widżet\"],\"android\":{\"plik\":\"android/Grosz-2.9.apk\",\"sha256\":\"d95815db4d641acc17760e21b071942264e33ec237aba56efa3ae0640c9a6296\",\"rozmiar\":16506850},\"windows\":{\"plik\":\"windows/grosz-2.9.json.gz\",\"sha256\":\"0267ec0062e67911d5d21bc6178bdf5b2a337e1b2e1212f64e08a034816497a7\",\"rozmiar\":188305}}",
- "s": "WjtunYJ0UGxOGfIROcmWiBqNn5CqbF0MNc9QEnrLKjdcTCRymi1OP4UXiw38197oLslizbuQS/vvcsAEW4ZUww=="
+ "d": "{\"wersja\":\"2.10\",\"data\":\"2026-12-26\",\"zmiany\":[\"Nowe kolory: przychody niebieskie, bilans i oszczędności zielone, wydatki czerwone\",\"Widżet w tych samych kolorach\"],\"android\":{\"plik\":\"android/Grosz-2.10.apk\",\"sha256\":\"650259ffaefb6eff08a6886c16ac79501c92b94f359644260e40bd3491a58490\",\"rozmiar\":16506854},\"windows\":{\"plik\":\"windows/grosz-2.10.json.gz\",\"sha256\":\"ec61371e7ebdac2518c412f0ab7c8bd811329f4f1032bf41b97bef7bbd963979\",\"rozmiar\":188302}}",
+ "s": "i3uVPj08abGYDUtxF2YI1DF0spJ7vLJu0ip9ysLPD4+4NTty0kjcnAfaGYgTvLmL+XyPrfU+XKeTu+USre0QdA=="
 }
