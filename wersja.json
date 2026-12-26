@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.7\",\"data\":\"2026-12-25\",\"zmiany\":[\"Notatki: zapiski z pracy i domu z datą, godziną i wyszukiwarką\",\"Karta „Wszystko” z podsumowaniem całości na Pulpicie\",\"Nowa nazwa: Everyday Wallet\"],\"android\":{\"plik\":\"android/Grosz-2.7.apk\",\"sha256\":\"224bbb152a06e0185b7d3158a1a68a5cb19e9cff7e5e10babaa0f1b645aebe44\",\"rozmiar\":16586450},\"windows\":{\"plik\":\"windows/grosz-2.7.json.gz\",\"sha256\":\"53eaa6f8c9b926863781d27d1d7def9284ecf4f2f5e0b52a7c06273c29dc75c4\",\"rozmiar\":285168}}",
- "s": "r27Gl5fBdl13Jj9spTbfa0FrR0EtUywINSQK139qqZBjb+o3DpmG/DwHnPTIAB05Pdj/y5Jeq1uYAiV1lZwIHQ=="
+ "d": "{\"wersja\":\"2.8\",\"data\":\"2026-12-26\",\"zmiany\":[\"Znaki + i − przy przychodach, wydatkach i bilansie oraz procenty w całej aplikacji\",\"Bilans wszystkich lat na Pulpicie, przychody i wydatki na wykresach w Statystykach\",\"„Całość” zamiast „Lata”, wyśrodkowane ikony, wygodniejsze pisanie notatek\",\"Usunięta synchronizacja\"],\"android\":{\"plik\":\"android/Grosz-2.8.apk\",\"sha256\":\"56d4ccb0f37f18106a3e5bd6380a179a4041e414672716acf716003b984df977\",\"rozmiar\":16511614},\"windows\":{\"plik\":\"windows/grosz-2.8.json.gz\",\"sha256\":\"f590e7442f6b0a0fa54f4bc689981594fd9908963b6d78d1a8398308c261607b\",\"rozmiar\":191071}}",
+ "s": "XdqwLk9igvuB4WyV2VeoAgcdrFMrTsc+yD2eoFaSJDBUyoWUE34cOvfcCaf7roCgQthS2wEWWsqq92lZWuJfJA=="
 }
