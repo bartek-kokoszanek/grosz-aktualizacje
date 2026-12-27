@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.12\",\"data\":\"2026-12-27\",\"zmiany\":[\"Bilans narastająco jako kaskada: widać, co dodał lub zabrał każdy dzień, miesiąc i rok\",\"Stuknięcie słupka pokazuje dokładną zmianę i stan bilansu\"],\"android\":{\"plik\":\"android/Grosz-2.12.apk\",\"sha256\":\"6d291b8edccb6346248a3c5c4251af5ba685fd7a98b69cc81c0ba32498d85ef2\",\"rozmiar\":16507890},\"windows\":{\"plik\":\"windows/grosz-2.12.json.gz\",\"sha256\":\"34e18581cd50b3460552dcfee229f40bda17b30d362ee7d21bbc45ae51dc1b93\",\"rozmiar\":189828}}",
- "s": "FGRLrYJ0L1J3ePWuyJ5EUYirvf0cCX1A2+29NlY2086mG3TUKyhki5aq6jh11vuOaA5RJlBjzH2IRSuoEznghg=="
+ "d": "{\"wersja\":\"2.13\",\"data\":\"2026-12-27\",\"zmiany\":[\"Porady: Twoja stopa oszczędności, poduszka finansowa, PPK, IKE, IKZE, OKI i nadpłata kredytu\",\"Gotowe cele oszczędnościowe z kwotami i limitami na 2027 rok\",\"Bilans narastająco jako kaskada\"],\"android\":{\"plik\":\"android/Grosz-2.13.apk\",\"sha256\":\"58e82fcdc97c2592dc2a81ebdf64da8264b3cfc0a0d8e469364660944c604487\",\"rozmiar\":16512942},\"windows\":{\"plik\":\"windows/grosz-2.13.json.gz\",\"sha256\":\"ec10e28ef4cb97af953a0a9b5cb414f4e0ba98414694f9f5372ba37bc8ef2e41\",\"rozmiar\":197072}}",
+ "s": "osZv3bxWGSn7dG0wYquHAtO9s/WvmD3tBxcz9SBD2IW1zh7HEjrz7HHsd6O4UScHAxXku7KxD92i6hJYIPAIdw=="
 }
