@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.17\",\"data\":\"2026-12-27\",\"zmiany\":[\"Pulpit: wykres bilansu pokazuje kwoty zamiast procentów\"],\"changes\":[\"Home: the balance chart shows amounts instead of percentages\"],\"android\":{\"plik\":\"android/Grosz-2.17.apk\",\"sha256\":\"74fd080aa1c434348c4aa4f630254036ff6ddf03032c23a01202c4c5992b7cc3\",\"rozmiar\":16533626},\"windows\":{\"plik\":\"windows/grosz-2.17.json.gz\",\"sha256\":\"9e824c50a4d671e2cebefd24150376874ec8fc9c216ced0da2bcfd60ed399051\",\"rozmiar\":222047}}",
- "s": "i5xslhZtKJki+LnPsaaO0oZb29fN6HGWILEDIao/IpuJmWk3zHEGLpINXZCfWWhsBEsleYVyq5lMugP+1aNJXA=="
+ "d": "{\"wersja\":\"2.18\",\"data\":\"2026-12-27\",\"zmiany\":[\"Kalkulator nadpłaty kredytu na Pulpicie i w Ustawieniach\",\"Rata przy innym oprocentowaniu\"],\"changes\":[\"Loan overpayment calculator on Home and in Settings\",\"Payment at a different interest rate\"],\"android\":{\"plik\":\"android/Grosz-2.18.apk\",\"sha256\":\"ba2dfb7922c29216e4a47a41ebc4796ba01bfd4adb008e39038b167a9602bb93\",\"rozmiar\":16539506},\"windows\":{\"plik\":\"windows/grosz-2.18.json.gz\",\"sha256\":\"175dd977d37fdba8e97272e38e5910634ee79e48ab14ecf0710ac4e75642776e\",\"rozmiar\":231288}}",
+ "s": "2sgMIFcVqwHgxnLaMrpr1p7VxPNylD4BFk/7PR1z25w5ij/Qy7sv6M2BSLQMrIytEXEpVillv52q30yvzkuzMQ=="
 }
