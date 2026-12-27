@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"2.16\",\"data\":\"2026-12-27\",\"zmiany\":[\"Pulpit: jeden wykres bilansu z ostatnich 12 miesięcy zamiast kółek\",\"Pod wykresem kwoty za każdy rok i całość\"],\"changes\":[\"Home: one balance chart for the last 12 months instead of the rings\",\"Amounts for each year and all time below the chart\"],\"android\":{\"plik\":\"android/Grosz-2.16.apk\",\"sha256\":\"278becc0f88a7a2dd6baff96b876695d4f5fca0b414cd39d8197cbadb0fc7c2f\",\"rozmiar\":16533746},\"windows\":{\"plik\":\"windows/grosz-2.16.json.gz\",\"sha256\":\"4891e55a9d1e582c0f0196442e9f18e035dad9030bb57c526df5a8493e9f1d93\",\"rozmiar\":222371}}",
- "s": "6Z1loxvJFXd6zGTJNiA4Ms9vLXz3LO4W6oZLfBSYJ96HSd3zmynlKg7xh89EMo2OeXMG7l3q5cITDJp5OhsDkA=="
+ "d": "{\"wersja\":\"2.17\",\"data\":\"2026-12-27\",\"zmiany\":[\"Pulpit: wykres bilansu pokazuje kwoty zamiast procentów\"],\"changes\":[\"Home: the balance chart shows amounts instead of percentages\"],\"android\":{\"plik\":\"android/Grosz-2.17.apk\",\"sha256\":\"74fd080aa1c434348c4aa4f630254036ff6ddf03032c23a01202c4c5992b7cc3\",\"rozmiar\":16533626},\"windows\":{\"plik\":\"windows/grosz-2.17.json.gz\",\"sha256\":\"9e824c50a4d671e2cebefd24150376874ec8fc9c216ced0da2bcfd60ed399051\",\"rozmiar\":222047}}",
+ "s": "i5xslhZtKJki+LnPsaaO0oZb29fN6HGWILEDIao/IpuJmWk3zHEGLpINXZCfWWhsBEsleYVyq5lMugP+1aNJXA=="
 }
