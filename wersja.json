@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"3.1\",\"data\":\"2026-12-28\",\"zmiany\":[\"Jasny wygląd do wyboru w Ustawieniach\",\"Nowe osoby zaczynają od zwykłych kategorii, Twoje zostają bez zmian\"],\"changes\":[\"Light appearance you can choose in Settings\",\"New users start with plain categories; yours stay as they are\"],\"android\":{\"plik\":\"android/Grosz-3.1.apk\",\"sha256\":\"3e96273ee3b16da65c33b8bc4bfcb89a7849b8cae663bc47cc3f76c93b9d9034\",\"rozmiar\":16646216},\"windows\":{\"plik\":\"windows/grosz-3.1.json.gz\",\"sha256\":\"ab5045a46d1f093516199f4a192bc49d340b9f47515f799c01856753e3cebc47\",\"rozmiar\":273371}}",
- "s": "OXwjT/nORP01y86KDc9QS7yWjFHkKe/AAYbxJu2XTLZCKNmy+Ze5INF1jBTX9Z+SImR0MMHaD3pdYK9irmUB/A=="
+ "d": "{\"wersja\":\"3.2\",\"data\":\"2026-12-28\",\"zmiany\":[\"Kalkulator nadpłaty kredytu wyróżniony na niebiesko, z ikoną\"],\"changes\":[\"The loan overpayment calculator now stands out in blue, with an icon\"],\"android\":{\"plik\":\"android/Grosz-3.2.apk\",\"sha256\":\"ae1ec2b05c5cbae48770264f3acd658109014948a68d572ad6d3a1f2d7a01891\",\"rozmiar\":16646508},\"windows\":{\"plik\":\"windows/grosz-3.2.json.gz\",\"sha256\":\"71b7ed77841a6861baa761cc0f9872c9165b470a45b823751d11a855a2152c70\",\"rozmiar\":273725}}",
+ "s": "3JUZ64rErwAQ1dWl03tD10WY/5oAHtZiQLWkjXkIiy23Zm3w32z5aYWK5CNxOLwQeNXHGbLUkzLgbc6zKYJY0A=="
 }
