@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"3.5\",\"data\":\"2026-12-31\",\"zmiany\":[\"Nowa zakładka Narzędzia: notatnik, kalkulator kredytu i porady o oszczędzaniu\"],\"changes\":[\"New Tools tab: notepad, loan calculator and saving tips\"],\"android\":{\"plik\":\"android/Grosz-3.5.apk\",\"sha256\":\"fd13e35fc2ad66d0abe628ffcaa194c6a3e75d5b1f90864dec6e830bbcecad81\",\"rozmiar\":16649673},\"windows\":{\"plik\":\"windows/grosz-3.5.json.gz\",\"sha256\":\"15264f8b147dc0e1ccf51776c3c88160c734361af10d1165cda3bd8d442d700a\",\"rozmiar\":281560}}",
- "s": "+VNvD5HPnzQ9IoPkIz5BDEHqQ+0NknAu4Br6fmzYSQF3CpobaG43Z7CAAb9o+i3X5JMezu3zwS0Mad1ggHzKXw=="
+ "d": "{\"wersja\":\"3.6\",\"data\":\"2026-12-31\",\"zmiany\":[\"Majątek netto w Narzędziach: aktywa, zobowiązania i zmiana w czasie\"],\"changes\":[\"Net worth in Tools: assets, liabilities and change over time\"],\"android\":{\"plik\":\"android/Grosz-3.6.apk\",\"sha256\":\"cd073efe934493fdea224dfaae91eadc4a1c06e55944ac779c9c44c47b4fd10a\",\"rozmiar\":16656261},\"windows\":{\"plik\":\"windows/grosz-3.6.json.gz\",\"sha256\":\"b85e6940f4ae1e32c8d18a0663a010592da6608718cbb35419d319e9ba2a39e4\",\"rozmiar\":292167}}",
+ "s": "cbv4VakFfmCPWM05fZAIpuEqUZ55VV6CFIlpOQ6ArXj5eCUJIaixmsYR9a76Ynm7owjNmZhFuYLboydsh+h0Eg=="
 }
