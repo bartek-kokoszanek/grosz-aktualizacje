@@ -1,4 +1,4 @@
 {
- "d": "{\"wersja\":\"3.6\",\"data\":\"2026-12-31\",\"zmiany\":[\"Majątek netto w Narzędziach: aktywa, zobowiązania i zmiana w czasie\"],\"changes\":[\"Net worth in Tools: assets, liabilities and change over time\"],\"android\":{\"plik\":\"android/Grosz-3.6.apk\",\"sha256\":\"cd073efe934493fdea224dfaae91eadc4a1c06e55944ac779c9c44c47b4fd10a\",\"rozmiar\":16656261},\"windows\":{\"plik\":\"windows/grosz-3.6.json.gz\",\"sha256\":\"b85e6940f4ae1e32c8d18a0663a010592da6608718cbb35419d319e9ba2a39e4\",\"rozmiar\":292167}}",
- "s": "cbv4VakFfmCPWM05fZAIpuEqUZ55VV6CFIlpOQ6ArXj5eCUJIaixmsYR9a76Ynm7owjNmZhFuYLboydsh+h0Eg=="
+ "d": "{\"wersja\":\"3.7\",\"data\":\"2027-01-01\",\"zmiany\":[\"Kalkulator zysku na OKI w Narzędziach\",\"Widżet: ikona aplikacji, a obok saldo miesiąca i roku\"],\"changes\":[\"OKI gain calculator in Tools\",\"Widget: the app icon with the balance of the month and year next to it\"],\"android\":{\"plik\":\"android/Grosz-3.7.apk\",\"sha256\":\"acfeefc72eb906ef9a2b1307d0e8b31f32daa99a5b4b916a6c2b10b5e77d05b2\",\"rozmiar\":16660352},\"windows\":{\"plik\":\"windows/grosz-3.7.json.gz\",\"sha256\":\"9ae9e8e1c68cd14895558bf6bc32d2c8fc7c84962797b6c29e5b50f1d4d37f16\",\"rozmiar\":299314}}",
+ "s": "UKhcaK5vi15oApLx2/I0aSM/oV9gQA8DhW35CrkBEUewAnUX2QvLwQ6teWx93ckC+WoN4Galc5IlLcWYWKzLmQ=="
 }
